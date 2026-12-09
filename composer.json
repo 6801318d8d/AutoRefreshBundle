@@ -3,7 +3,7 @@
     "description": "Keep open Kimai pages up to date, within a second, with timesheets changed in the mobile app, another device or the API",
     "homepage": "https://github.com/6801318d8d/AutoRefreshBundle",
     "type": "kimai-plugin",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "license": "MIT",
     "authors": [
         {
